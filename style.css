@@ -1,0 +1,41 @@
+.container {
+  margin: 10px;
+  padding: 10px;
+}
+
+.SwitchToggle {
+  padding: 5px 10px;
+  margin-top: 20px;
+  display: inline-block;
+  width: 70px;
+  border-radius: 50px;
+  background-color: rgb(205, 198, 198);
+  cursor: pointer;
+  margin-left: calc(100vw - 170px);
+}
+
+.ball {
+  margin-top: 2px;
+  border-radius: 100px;
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  background-color: rgb(245, 242, 242);
+  transition: transform 0.2s linear;
+  transform: translateX(0px);
+}
+
+.dark {
+  background-color: rgb(51, 50, 50);
+}
+
+.toggleSwitchOn {
+  background-color: #0ba6ff;
+}
+.circleMove {
+  transform: translateX(40px);
+}
+
+.toggleMove {
+  background-color: #0ba6ff;
+}
